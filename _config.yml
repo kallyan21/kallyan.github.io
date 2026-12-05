@@ -1,0 +1,39 @@
+title: Lily & Bird
+tagline: Lily of the field and bird of the air
+description: Notes from the hills — work, code and ordinary days.
+# For a user site (username.github.io) leave url/baseurl as is, then set url.
+# For a project site, set baseurl: "/repo-name".
+url: ""
+baseurl: ""
+
+author: Your Name
+github_username: your-github-username
+email: you@example.com
+
+markdown: kramdown
+highlighter: rouge
+permalink: /posts/:year/:month/:day/:title/
+
+paginate: 6
+paginate_path: "/page:num/"
+
+plugins:
+  - jekyll-feed
+  - jekyll-paginate
+
+feed:
+  path: feed.xml
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor
+
+defaults:
+  - scope:
+      path: ""
+      type: posts
+    values:
+      layout: post
+      math: true
