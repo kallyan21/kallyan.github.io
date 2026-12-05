@@ -4,7 +4,7 @@ description: Notes from the hills — work, code and ordinary days.
 # For a user site (username.github.io) leave url/baseurl as is, then set url.
 # For a project site, set baseurl: "/repo-name".
 url: ""
-baseurl: ""
+baseurl: "kallyan.github.io"
 
 author: Kallyan Chakma
 github_username: Kallyan21
