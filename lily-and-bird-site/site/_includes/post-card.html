@@ -1,0 +1,17 @@
+{% assign post = include.post %}
+<a class="card" href="{{ post.url | relative_url }}">
+  <div class="card-body">
+    <h2>{{ post.title }}</h2>
+    <p>{{ post.excerpt | strip_html | truncatewords: 30 }}</p>
+    <div class="meta">
+      <span>{{ post.date | date: "%b %-d, %Y" }}</span>
+      {% if post.categories.size > 0 %}<span class="cat">{{ post.categories | first }}</span>{% endif %}
+    </div>
+  </div>
+  <svg class="thumb" viewBox="0 0 120 96" aria-hidden="true">
+    <rect width="120" height="96" fill="#dce8e6"/>
+    <path d="M0 62 L30 28 L52 52 L74 20 L120 64 V96 H0 Z" fill="#9db0bd"/>
+    <path d="M0 74 Q30 56 60 70 T120 66 V96 H0 Z" fill="#4c7d57"/>
+    <path d="M0 90 Q30 80 60 90 T120 86" fill="none" stroke="#3b8e96" stroke-width="5" stroke-linecap="round"/>
+  </svg>
+</a>
